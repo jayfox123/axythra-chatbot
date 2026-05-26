@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Axythra — AI-Driven Solutions for Business Automation</title>
+
+  <!-- ============================================================
+    SESSION 7 — index.html
+    Axythra brand applied:
+    - Space Grotesk font
+    - Dark Navy Pro color palette
+    - Axythra logo in hero and chat launcher
+    - Gradient CTA buttons
+  ============================================================ -->
+
+  <!-- Space Grotesk — Axythra brand font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Axythra styles -->
+  <link rel="stylesheet" href="css/chatbot.css" />
+  <link rel="stylesheet" href="css/leadform.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+    DEMO PAGE CONTENT
+    Replace this section with your real website in Session 8.
+    Keep the scripts at the bottom — those stay on every page.
+  ============================================================ -->
+  <main class="demo-page">
+    <div class="demo-hero">
+
+      <!-- Axythra Logo -->
+      <!-- SESSION 7: Logo placed here — update src path if needed -->
+      <img
+        src="AXYTHRA_LOGO.png"
+        alt="Axythra logo"
+        class="demo-logo"
+      />
+
+      <!-- Tagline -->
+      <p class="tagline">AI-Driven Solutions for Business Automation</p>
+
+      <!-- Main heading -->
+      <h1>Axythra</h1>
+
+      <!-- Brand divider line -->
+      <div class="brand-divider"></div>
+
+      <!-- Subtitle -->
+      <p>Workflow automation · Funnel workflows · Website building</p>
+
+      <!-- Button group -->
+      <div class="btn-group">
+
+        <!-- Button 1: Book a call -->
+        <!-- SESSION 7: Replace # with your Calendly link -->
+        <a href="#" class="demo-cta">
+          Book a Free Discovery Call
+        </a>
+
+        <!-- Button 2: Lead capture form trigger -->
+        <button class="demo-cta demo-cta-secondary" id="trigger-lead-form"
+          style="cursor:pointer; border:none;">
+          Get a Free Quote →
+        </button>
+
+        <!-- Button 3: Direct email contact -->
+        <!-- SESSION 7: Email already set to axythra@gmail.com -->
+        <a href="mailto:axythra@gmail.com" class="demo-cta demo-cta-outline">
+          Get in Touch →
+        </a>
+
+      </div>
+    </div>
+  </main>
+  <!-- END DEMO PAGE CONTENT -->
+
+
+  <!-- ============================================================
+    CHATBASE EMBED SCRIPT
+    Your bot ID: CPeWm7ZsTTHfo0GeG3vjx
+  ============================================================ -->
+  <script>
+    window.chatbaseConfig = {
+      chatbotId: "CPeWm7ZsTTHfo0GeG3vjx",
+    }
+  </script>
+  <script
+    src="https://www.chatbase.co/embed.min.js"
+    id="CPeWm7ZsTTHfo0GeG3vjx"
+    defer>
+  </script>
+
+
+  <!-- ============================================================
+    AXYTHRA CHATBOT SCRIPTS
+  ============================================================ -->
+  <script src="js/chatbot.js"></script>
+  <script src="js/leadform.js"></script>
+
+</body>
+</html>
